@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-## ANTHROPIC_API_KEY = TO REPLACE WITH YOUR OWN KEY
+ANTHROPIC_API_KEY = os.environ["ANTHROPIC_API_KEY"]
 
 MODEL = "claude-haiku-5-5"
 THINKING = {"type": "disabled"}      # for "claude-sonnet-5-5" write {"type": "between_tools"}
